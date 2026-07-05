@@ -1,0 +1,10 @@
+ All the commands of git
+ git log
+ git status
+ git add .
+ git commit -m ""
+ git reset
+ cd
+ mkdir
+ rm
+
